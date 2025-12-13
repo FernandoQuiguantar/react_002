@@ -8,16 +8,18 @@ const typeClasses = {
   warning: "bg-yellow-400 text-white hover:bg-yellow-500",
 };
 
-function Button({ type, text, onClick, disabled }) {
+function ButtonComponent({ type, text, onClick, disabled, buttonType = "button" }) {
   return (
     <button 
       onClick={onClick}
       disabled={disabled}
       className={`${baseClasses} ${typeClasses[type]}`}
-    >
+      type={buttonType}
+      >
       {text}
+      
     </button>
   );
 }
 
-export default Button;
+export default ButtonComponent;

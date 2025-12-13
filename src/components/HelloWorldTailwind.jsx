@@ -1,4 +1,4 @@
-import Button from "./Button";
+import Button from "./ButtonComponent";
 
 export default function HelloWorldTailwind() {
 
@@ -27,7 +27,7 @@ export default function HelloWorldTailwind() {
         <Button
             type="danger"
             text="Click Me"
-            onClick={() => alert('Button Clicked!')}
+            onClick={() => console.log('Soy un Boton Rojo')}
             disabled={false}
         /> 
       </div>
